@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隐私政策 · 离线字幕工坊</title>
+<meta name="description" content="离线字幕工坊在你的设备本地处理视频，不收集任何个人数据。">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<style>
+  :root { --ink: #171717; --body: #4d4d4d; --mute: #8f8f8f; --hairline: #ebebeb; --canvas: #fafafa; --link: #0068d6; color-scheme: light dark; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ededed; --body: #a1a1a1; --mute: #8f8f8f; --hairline: #2e2e2e; --canvas: #0a0a0a; --link: #52a8ff; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--canvas); color: var(--body); font: 400 16px/1.6 "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 16px 72px; }
+  h1 { color: var(--ink); font-size: 34px; line-height: 1.15; letter-spacing: -1px; margin: 0 0 8px; font-weight: 600; }
+  h2 { color: var(--ink); font-size: 20px; letter-spacing: -0.4px; margin: 36px 0 8px; font-weight: 600; }
+  p, li { margin: 0 0 12px; }
+  ul { padding-left: 20px; }
+  a { color: var(--link); }
+  .meta { color: var(--mute); font-size: 14px; margin-bottom: 32px; }
+  .back { display: inline-block; margin-bottom: 32px; font-size: 14px; text-decoration: none; }
+  strong { color: var(--ink); font-weight: 600; }
+  hr { border: 0; border-top: 1px solid var(--hairline); margin: 40px 0 16px; }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="./">← 离线字幕工坊</a>
+  <h1>隐私政策</h1>
+  <p class="meta">适用于离线字幕工坊网站与安卓应用 · 生效日期：2026 年 12 月 29 日</p>
+
+  <p><strong>简而言之：离线字幕工坊不收集、不存储、不分享任何个人数据。</strong>你的视频、音频与识别结果默认全部在本机处理，绝不会上传。</p>
+
+  <h2>我们是谁</h2>
+  <p>离线字幕工坊是基于开源项目改造的本地字幕提取工具，源码公开于 <a href="https://github.com/mingwuyan/pixelwash-android-zh">github.com/mingwuyan/pixelwash-android-zh</a>，你可以自行核对本文所述的一切。</p>
+
+  <h2>你的视频与音频</h2>
+  <p>打开视频后，应用使用设备自带的视频解码器与本地模型（PP-OCRv6 文字检测/识别、TinyASR 语音识别）逐帧或按音轨处理，在你的设备上生成 SRT/TXT 字幕。任何视频、画面帧、音频片段、文件名或识别结果都不会发送给我们或任何第三方。</p>
+
+  <h2>可选联网功能</h2>
+  <p>「AI 安全校正」与「AI 翻译」默认关闭。只有当你主动勾选并填写自己的 OpenAI 兼容 API 地址、密钥与模型时，应用才会把<strong>识别出的文字</strong>发送到你指定的接口；视频与音频永不上传。接口地址、密钥与偏好设置仅保存在本机 localStorage 中，不会同步或上传。</p>
+
+  <h2>我们收集什么</h2>
+  <p>什么都不收集。应用没有账号、无需登录、没有统计分析、没有广告、没有追踪，也不使用 Cookie。首次使用语音识别时，按需从公开模型仓库下载所选语言的模型文件并缓存到本机，后续可完全离线使用；下载请求不包含你的视频或个人信息。</p>
+
+  <h2>哪些内容会留在你的设备上</h2>
+  <ul>
+    <li><strong>模型文件：</strong>OCR 模型随应用打包；中日语音模型按需下载并缓存到应用私有目录。</li>
+    <li><strong>主题与 API 配置：</strong>保存在浏览器或应用的本地存储中，可随时清除。</li>
+    <li><strong>字幕文件：</strong>在安卓端，点击导出后由 MediaStore 写入 <code>Download/SubtitleWorkshop</code>，无需存储权限；也可通过系统分享面板导出到你自己选择的应用。在网页端，点击导出会触发浏览器下载。</li>
+  </ul>
+  <p>卸载应用或清除网站数据即可删除本应用存储的全部内容。</p>
+
+  <h2>安卓权限</h2>
+  <p>应用仅声明框架（Capacitor）自带的常规网络权限，用于可选的语音模型下载与由你主动启用的 AI 接口；默认离线使用时不会发起任何业务数据上传。保存字幕使用 Android 媒体存储，无需存储权限。</p>
+
+  <h2>网站托管</h2>
+  <p>网站托管于 GitHub Pages。与任何托管服务一样，GitHub 可能为交付与保障站点安全而处理 IP 地址等技术信息，详见 <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私声明</a>。本应用本身不会收到这些信息。</p>
+
+  <h2>儿童</h2>
+  <p>离线字幕工坊是通用视频工具，不面向 13 岁以下儿童，也不会收集包括儿童在内的任何人的数据。</p>
+
+  <h2>政策变更</h2>
+  <p>若本政策有所变更，新版将以新的生效日期发布在本页。所有历史版本均保留在 GitHub 的公开提交历史中。</p>
+
+  <h2>联系我们</h2>
+  <p>对隐私有疑问？请前往 <a href="https://github.com/mingwuyan/pixelwash-android-zh/issues">github.com/mingwuyan/pixelwash-android-zh/issues</a> 提交 Issue。</p>
+
+  <hr>
+  <p class="meta">离线字幕工坊免费且开源；第三方模型与依赖许可见 THIRD_PARTY_NOTICES.md。</p>
+</main>
+</body>
+</html>

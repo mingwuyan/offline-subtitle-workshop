@@ -1,0 +1,7 @@
+{
+  "appId": "com.subtitlecraft.offline",
+  "appName": "离线字幕工坊",
+  "webDir": "dist",
+  "android": { "allowMixedContent": false, "webContentsDebuggingEnabled": false },
+  "server": { "androidScheme": "https" }
+}

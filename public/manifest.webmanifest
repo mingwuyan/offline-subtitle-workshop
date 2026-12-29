@@ -1,0 +1,16 @@
+{
+  "name": "离线字幕工坊 · 本地生成 SRT 字幕",
+  "short_name": "离线字幕工坊",
+  "description": "逐帧 OCR 或语音识别，在设备本地从视频生成 SRT/TXT 字幕。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fafafa",
+  "theme_color": "#171717",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

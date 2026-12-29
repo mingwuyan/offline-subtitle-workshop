@@ -1,0 +1,17 @@
+node_modules/
+dist/
+android/app/build/
+android/.gradle/
+android/build/
+*.keystore
+*.jks
+keystore.properties
+.DS_Store
+test-media/
+
+# 归档的大模型权重不入库（只保留归档代码）
+optional/onnx-migan/models/
+
+# 按需从魔搭下载的语音识别/语言检测模型不入库（保留许可与说明文件）
+models/asr/*/*.tzf.gz
+models/asr/lid/*.bin.gz
